@@ -30,6 +30,9 @@ El objetivo de este documento de visión es mostrar los elementos que son tenido
 
 ### 1.3 Referencias:
 
+El documento de visión hace referencia a datos sobre el mercado de videojuegos de la página newzoo
+
+[https://newzoo.com/](https://newzoo.com/)
 
 
 ### 1.4 Visión general
