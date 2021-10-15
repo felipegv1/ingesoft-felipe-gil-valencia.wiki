@@ -66,7 +66,7 @@ En la anterior imagen se ven algunos de los géneros de videojuegos con mayores 
 El proyecto de juego de rol “El héroe de las eras” busca captar la atención de posibles jugadores que estén interesados en videojuegos en general y más en específico a videojuegos donde el jugador pueda controlar y tomar decisiones para el desarrollo de un personaje. Por lo general las personas juegan videojuegos como forma de entretenimiento, en el caso de “El héroe de las eras” este videojuego tiene elementos de gestión de personaje donde el jugador podrá interaccionar de formas diferentes con su personaje.
 
 
-### 2.3 Declaración de posición de producto
+### 2.3 Declaración de posición del proyecto
 
 
 Para el usuario(jugador), que jugara “El héroe de las eras” que es un juego de rol que tiene como características principales tener elementos de personalización y gestión del personaje que el jugador creara. Otros juegos de este mismo género (JDR) suelen tener sistemas de gestión de personaje muy complejos haciendo difícil la entrada para nuevos jugadores, en cambio otra de las características de este videojuego es tener los elementos de gestión de forma simple para que jugadores no muy experimentados puedan jugar al juego sin tener muchas complicaciones, pero de forma que jugadores experimentados puedan de igual forma jugar este juego sin aburrirse.  
