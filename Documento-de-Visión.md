@@ -23,7 +23,7 @@ El objetivo de este documento de visión es mostrar los elementos que son tenido
 
 **R**: Restricción 
 
-*PC*: Siglas en ingles de personal computer (Computador personal).
+**PC**: Siglas en ingles de personal computer (Computador personal).
 
 **Single-player**: Hace referencia a videojuegos de un solo jugador.
 
@@ -45,6 +45,8 @@ El contenido del documento de visión esta numerado en secciones y subsecciones.
 [4: Visión general del proyecto](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#4-visi%C3%B3n-general-del-proyecto)
 
 [5: Características del proyecto](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#5-caracter%C3%ADsticas-del-proyecto)
+
+[6: Restricciones](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#6-restricciones)
 
 ***
 
