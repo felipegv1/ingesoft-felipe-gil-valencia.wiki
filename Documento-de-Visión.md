@@ -27,7 +27,11 @@ El objetivo de este documento de visión es mostrar los elementos que son tenido
 ### 1.3 Referencias:
 
 
+
 ### 1.4 Visión general
+
+El contenido del documento de visión esta numerado en secciones y subsecciones. Comenzando por **1.introducción**, **2.Posicionamiento**, **3. partes interesadas y usuarios**, **4. Visión general del proyecto**, **5. Características del proyecto**.
+
 [1: Introducción](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#1-introducci%C3%B3n)
 
 [2: Posicionamiento](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#2-posicionamiento)
@@ -69,6 +73,15 @@ Para el usuario(jugador), que jugara “El héroe de las eras” que es un juego
 ***
 
 ## 3: Descripciones de la parte interesada y del usuario
+
+### 3.1 Datos demográficos del mercado
+
+Junto a los ingresos y gastos de jugadores en videojuegos también a crecido la cantidad de personas que juegan videojuegos, la gran mayoría en dispositivos móviles(Smartphones).
+
+Con estos datos es posible inferir que hay una gran cantidad de posibles jugadores tanto nuevos como antiguos dispuestos a jugar al juego de este proyecto. En caso de entretener al jugador es posible recibir reseñas positivas para mejorar el posicionamiento y la visibilidad del juego.
+
+
+![Global](https://newzoo.com/wp-content/uploads/2021/07/Newzoo_Global_Player_Forecast_June2021-1536x864.png)
 
 ### 3.2 Resumen de la parte interesada
 
@@ -257,13 +270,21 @@ El juego de rol “El héroe de las eras” es parecido a otros videojuegos en e
 Acciones que son realizadas por el jugador
 
 **C1**: Seleccionar raza y clase del personaje.
+
 **C2**: Elegir la apariencia del personaje.
+
 **C3**: Dar nombre al personaje.
+
 **C4**: Abrir y cerrar interfaces (características, habilidades, inventario).
+
 **C5**. Distribuir puntos de característica.
+
 **C6**. Ver y mejorar habilidades.
+
 **C7**. Ver objetos.
+
 **C8**. Equipar y desequipar objetos.
+
 **C9**. Subir de nivel al personaje.
 
 
