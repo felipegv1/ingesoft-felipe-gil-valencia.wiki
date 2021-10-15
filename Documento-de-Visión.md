@@ -19,7 +19,13 @@ El objetivo de este documento de visión es mostrar de forma general
 
 
 ### 1.5 Visión general
+[1: Introducción](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#1-introducci%C3%B3n)
+
 [2: Posicionamiento](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#2-posicionamiento)
+
+[3: Descripciones de la parte interesada y del usuario](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#3-descripciones-de-la-parte-interesada-y-del-usuario)
+
+[4: Visión general del proyecto](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#4-visi%C3%B3n-general-del-proyecto)
 
 ***
 
