@@ -11,7 +11,7 @@ El objetivo de este documento de visión es mostrar los elementos que son tenido
 
 ### 1.2 Definiciones, acrónimos y abreviaturas
 
-**RPG**: Siglas en ingles de juego de rol (role-playing game), Los juegos de rol son un genero de los videojuegos donde el jugador controla un personaje. El jugador puede tomar decisiones propias de como va a avanzar y gestionar su personaje en el videojuego.
+**RPG**: Siglas en ingles de role-playing game (juego de rol), Los juegos de rol son un genero de los videojuegos donde el jugador controla un personaje. El jugador puede tomar decisiones propias de como va a avanzar y gestionar su personaje en el videojuego.
 
 **PI**: Parte interesada
 
@@ -20,6 +20,10 @@ El objetivo de este documento de visión es mostrar los elementos que son tenido
 **OB**: Objetivo
 
 **C**: Característica
+
+**R**: Restricción 
+
+*PC*: Siglas en ingles de personal computer (Computador personal).
 
 **Single-player**: Hace referencia a videojuegos de un solo jugador.
 
@@ -30,7 +34,7 @@ El objetivo de este documento de visión es mostrar los elementos que son tenido
 
 ### 1.4 Visión general
 
-El contenido del documento de visión esta numerado en secciones y subsecciones. Comenzando por **1.introducción**, **2.Posicionamiento**, **3. partes interesadas y usuarios**, **4. Visión general del proyecto**, **5. Características del proyecto**.
+El contenido del documento de visión esta numerado en secciones y subsecciones. Comenzando por **1.introducción**, **2.Posicionamiento**, **3. partes interesadas y usuarios**, **4. Visión general del proyecto**, **5. Características del proyecto**, **6. Restricciones**.
 
 [1: Introducción](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#1-introducci%C3%B3n)
 
@@ -289,5 +293,20 @@ Acciones que son realizadas por el jugador
 
 **C9**. Subir de nivel al personaje.
 
+***
+
+## 6: Restricciones
+
+### Restricciones
+
+**R1**: El videojuego puede tener restricciones de edad que pueden variar según la región, país o sistema de clasificación, estas restricciones son dadas por los elementos que tiene el videojuego.
+
+**R2**: La descarga del videojuego estará disponible en algunas plataformas de distribución digital de videojuegos y es el jugador que deberá tener acceso a estas.
+
+**R3**: En el caso de que el jugador juegue en pc, esté deberá tener el hardware y software mínimo necesario para la ejecución del juego.
+
+**R4**: Dependiendo la plataforma y el dispositivo el jugador deberá contar con los periféricos necesarios para el funcionamiento del juego. (Controladores en consolas, teclado y ratón en pc, touchpad en móviles).
 
 
+
+***
