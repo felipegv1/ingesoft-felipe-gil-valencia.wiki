@@ -6,7 +6,7 @@
 
 ### 1.1 Objetivo
 
-El objetivo de este documento de visión es 
+El objetivo de este documento de visión es mostrar de forma general 
 
 
 ### 1.2 Alcance
@@ -206,7 +206,7 @@ Sistema que muestra las funcionalidades del inventario donde el jugador tendrá 
 
 **Sistema de gestión general**:
 
-![Gestion general](https://media.slid.es/uploads/1978114/images/9019123/pasted-from-clipboard.png)
+![Gestion general](https://media.slid.es/uploads/1978114/images/9019268/pasted-from-clipboard.png)
 
 ***
 
@@ -214,9 +214,9 @@ Sistema que muestra las funcionalidades del inventario donde el jugador tendrá 
 
 Sistemas que muestran algunas opciones que podrá seleccionar el jugar cuando el personaje suba de nivel (evolución de personaje).
 
-![Evolucion 1](https://media.slid.es/uploads/1978114/images/9019121/pasted-from-clipboard.png)
+![Evolucion 1](https://media.slid.es/uploads/1978114/images/9019254/pasted-from-clipboard.png)
 
-![Evolucion 2](https://media.slid.es/uploads/1978114/images/9019122/pasted-from-clipboard.png)
+![Evolucion 2](https://media.slid.es/uploads/1978114/images/9019255/pasted-from-clipboard.png)
 
 
 ***
