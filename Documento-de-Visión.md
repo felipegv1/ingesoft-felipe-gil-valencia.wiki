@@ -6,19 +6,28 @@
 
 ### 1.1 Objetivo
 
-El objetivo de este documento de visión es mostrar de forma general 
+El objetivo de este documento de visión es mostrar los elementos que son tenidos en cuenta en el desarrollo del proyecto juego de rol “El héroe de las eras”, y contextualizar a las personas que lean este documento sobre los elementos del proyecto.
 
 
-### 1.2 Alcance
+### 1.2 Definiciones, acrónimos y abreviaturas
+
+**RPG**: Siglas en ingles de juego de rol (role-playing game), Los juegos de rol son un genero de los videojuegos donde el jugador controla un personaje. El jugador puede tomar decisiones propias de como va a avanzar y gestionar su personaje en el videojuego.
+
+**PI**: Parte interesada
+
+**U**: Usuario
+
+**OB**: Objetivo
+
+**C**: Característica
+
+**Single-player**: Hace referencia a videojuegos de un solo jugador.
 
 
-### 1.3 Definiciones, acrónimos y abreviaturas
+### 1.3 Referencias:
 
 
-### 1.4 Referencias:
-
-
-### 1.5 Visión general
+### 1.4 Visión general
 [1: Introducción](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#1-introducci%C3%B3n)
 
 [2: Posicionamiento](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#2-posicionamiento)
@@ -223,7 +232,39 @@ Sistemas que muestran algunas opciones que podrá seleccionar el jugar cuando el
 ![Evolucion 1](https://media.slid.es/uploads/1978114/images/9019254/pasted-from-clipboard.png)
 
 ![Evolucion 2](https://media.slid.es/uploads/1978114/images/9019255/pasted-from-clipboard.png)
+***
+
+### Objetivos
+
+**OB1**: Generar interés en una cantidad x de posibles jugadores.
+
+**OB2**: Esperar una cantidad x de jugadores en los primeros meses
+
+**OB3**: Más del 50% de jugadores terminan el juego en al menos 1 mes.
+
+**OB4**: Conseguir un porcentaje alto en reseñas positivas.
+
+### 4.1 Perspectiva del proyecto
+
+
+El juego de rol “El héroe de las eras” es parecido a otros videojuegos en el mercado, al pertenecer al genero de RPG tiene sistemas base parecidos a las de otros juegos como la creación, la gestión y evolución del personaje, con la característica de que estos sistemas pueden ser más simples a esos mismos sistemas en otros juegos, lo que puede hacer mas interesante este juego a jugadores nuevos o poco experimentados con videojuegos de este género. Al igual que otros juegos este juego será distribuido por alguna plataforma de distribución digitales de videojuegos.
 
 
 ***
+
+## 5: Características del proyecto
+
+Acciones que son realizadas por el jugador
+
+**C1**: Seleccionar raza y clase del personaje.
+**C2**: Elegir la apariencia del personaje.
+**C3**: Dar nombre al personaje.
+**C4**: Abrir y cerrar interfaces (características, habilidades, inventario).
+**C5**. Distribuir puntos de característica.
+**C6**. Ver y mejorar habilidades.
+**C7**. Ver objetos.
+**C8**. Equipar y desequipar objetos.
+**C9**. Subir de nivel al personaje.
+
+
 
