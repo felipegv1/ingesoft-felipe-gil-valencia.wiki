@@ -19,7 +19,7 @@ El objetivo de este documento de visión es mostrar de forma general
 
 
 ### 1.5 Visión general
-[2: Posicionamiento](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Visi%C3%B3n#2-posicionamiento)
+[2: Posicionamiento](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#2-posicionamiento)
 
 ***
 
