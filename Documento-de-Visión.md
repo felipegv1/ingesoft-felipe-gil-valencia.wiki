@@ -96,6 +96,128 @@ Descripción: Es la persona que comprara el videojuego e interactuara(jugara) co
 
 
 Parte interesada: PI4
+***
+
+### 3.4 Entorno de usuario
+
+* Al ser un videojuego single-player solo podrá interaccionar con los elementos presentes en el juego. 
+* Los elementos de RPG en el juego permiten que el jugador tome sus propias decisiones al momento de hacer algo en el juego, por lo que los objetivos y la duración de estos dependen del jugador.
+* El jugador necesitara un pc (Computador personal) con un mino de características para poder jugar al videojuego, con un sistema operativo Windows.
+* Para descargar el videojuego será necesario instalar primero una plataforma de distribución digital de videojuegos como Steam o Epic Games Store entre otras plataformas.
+
+### 3.5 Perfiles de parte interesada
+
+**PI1 Inversionista**
+
+Descripción: Persona que invierte en el desarrollo del videojuego de rol, y que estará pendiente del desarrollo de los elementos planteados en la propuesta del videojuego y que estos sean llevados a cabo de buena forma.
+
+Responsabilidades: Dar seguimiento al desarrollo del proyecto.
+
+Criterio de éxito: La finalización del desarrollo del videojuego de rol.
+
+Implicación: Revisar que el desarrollo se esté cumpliendo con lo especificado en la propuesta.
+
+Entregables: Los entregables serán los módulos definidos en los Backlogs y Sprints. Cada modulo puede ser una funcionalidad o elemento del videojuego.
+***
+
+**PI2 Desarrollador**
+
+Descripción: Persona que conoce sobre el desarrollo de videojuegos y en específico sobre los elementos que tiene un juego de rol.
+
+Responsabilidad: Desarrollar los elementos(funcionalidades) del videojuego e integrar las funcionalidades.
+
+Criterio de éxito: Desarrollar funcionalidades de forma correcta.
+
+Implicación: El desarrollador podrá hacer pruebas de diferentes funcionalidad con el fin de tener la menor cantidad de bugs (errores).
+***
+
+
+**PI3 Diseñador**
+
+Descripción: Persona que tendrá conocimientos sobre el diseño de videojuegos.
+
+Responsabilidad: Diseñar interfaces y elementos que tendrá el videojuego.
+
+Criterio de éxito: Diseñar interfaces que sean entendidas por los PI4 (Jugadores).
+
+implicación: El diseñador podrá hacer interfaces que sean coherentes y entendibles para las demás personas implicadas.
+***
+
+### 3.6 Perfiles de usuario
+**U1 Jugador nuevo**
+
+Descripción: Persona que busca jugar un juego sin importar el genero de este, y que no necesariamente conoce los elementos comunes que tiene un juego de rol.
+
+Criterio de éxito: Que el jugador compre y juegue al videojuego de rol.
+
+Implicación: Que se interese sobre el juego y continue jugando al pasar el tiempo.
+
+***
+
+**U1 Jugador experimentado**
+
+Descripción: Persona que a jugado otros juegos del mismo género (RPG) y que tiene conocimiento acerca de los elementos que tienen estos juegos. 
+
+Criterio de éxito: Que el jugador recomiende el juego a otras personas.
+
+implicación: Puede dar feedback sobre los elementos del videojuego como funcionalidades o diseño.  
+
+***
+
+## 4: Visión general del proyecto
+
+Sistema propuesto
+
+El sistema propuesto tiene tres módulos principales los cuales serían:
+
+**Creación**:
+
+En este sistema se ven las características que tendría la creación del personaje que serán seleccionadas por el jugador.
+
+![Creacion](https://media.slid.es/uploads/1978114/images/9019120/pasted-from-clipboard.png)
+
+***
+
+En el sistema de gestión se dividirá en varios submódulos cada uno con funcionalidades en especifico
+
+**Gestión Características**:
+
+En este sistema se muestra como seria la funcionalidad de distribuir características del personaje.
+
+![Gestion Caracteristicas](https://media.slid.es/uploads/1978114/images/9019124/pasted-from-clipboard.png)
+
+***
+
+**Gestión Habilidades**:
+
+En el sistema de gestión de habilidades se muestran los pasos que el jugador debe seguir para la gestión de habilidades.
+
+![Gestion habilidades](https://media.slid.es/uploads/1978114/images/9019125/pasted-from-clipboard.png)
+
+***
+
+**Gestión Inventario**:
+
+Sistema que muestra las funcionalidades del inventario donde el jugador tendrá varias opciones a elegir.
+
+![Gestion inventario](https://media.slid.es/uploads/1978114/images/9019126/pasted-from-clipboard.png)
+
+***
+
+**Sistema de gestión general**:
+
+![Gestion general](https://media.slid.es/uploads/1978114/images/9019123/pasted-from-clipboard.png)
+
+***
+
+**Evolución**:
+
+Sistemas que muestran algunas opciones que podrá seleccionar el jugar cuando el personaje suba de nivel (evolución de personaje).
+
+![Evolucion 1](https://media.slid.es/uploads/1978114/images/9019121/pasted-from-clipboard.png)
+
+![Evolucion 2](https://media.slid.es/uploads/1978114/images/9019122/pasted-from-clipboard.png)
 
 
 ***
+
