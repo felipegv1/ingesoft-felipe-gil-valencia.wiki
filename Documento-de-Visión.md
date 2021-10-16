@@ -312,6 +312,10 @@ Acciones que son realizadas por el jugador
 
 **R4**: Dependiendo la plataforma y el dispositivo el jugador deberá contar con los periféricos necesarios para el funcionamiento del juego. (Controladores en consolas, teclado y ratón en pc, touchpad en móviles).
 
+***
+
+Limites
+**L1**: El juego no incluye guías de que hacer en momentos específicos del videojuego.
 
 
 ***
