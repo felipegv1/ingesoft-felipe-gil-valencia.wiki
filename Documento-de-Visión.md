@@ -13,9 +13,7 @@ El objetivo de este documento de visión es mostrar los elementos tenidos en cue
 
 **RPG**: Siglas en ingles de role-playing game (juego de rol), Los juegos de rol son un genero de los videojuegos donde el jugador controla un personaje. El jugador puede tomar decisiones propias de como va a avanzar y gestionar su personaje en el videojuego.
 
-**PI**: Parte interesada
-
-**U**: Usuario
+**AC**: Actor
 
 **OB**: Objetivo
 
@@ -148,7 +146,7 @@ Parte interesada: PI4
 
 ### 3.5 Perfiles de parte interesada
 
-**PI1 Inversionista**
+**AC1 Inversionista**
 
 Descripción: Persona que invierte en el desarrollo del videojuego de rol, y que estará pendiente del desarrollo de los elementos planteados en la propuesta del videojuego y que estos sean llevados a cabo de buena forma.
 
@@ -161,7 +159,7 @@ Implicación: Revisar que el desarrollo se esté cumpliendo con lo especificado 
 Entregables: Los entregables serán los módulos definidos en los Backlogs y Sprints. Cada modulo puede ser una funcionalidad o elemento del videojuego.
 ***
 
-**PI2 Desarrollador**
+**AC2 Desarrollador**
 
 Descripción: Persona que conoce sobre el desarrollo de videojuegos y en específico sobre los elementos que tiene un juego de rol.
 
@@ -173,7 +171,7 @@ Implicación: El desarrollador podrá hacer pruebas de diferentes funcionalidad 
 ***
 
 
-**PI3 Diseñador**
+**AC3 Diseñador**
 
 Descripción: Persona que tendrá conocimientos sobre el diseño de videojuegos.
 
@@ -185,7 +183,8 @@ implicación: El diseñador podrá hacer interfaces que sean coherentes y entend
 ***
 
 ### 3.6 Perfiles de usuario
-**U1 Jugador nuevo**
+
+**AC4 Jugador nuevo**
 
 Descripción: Persona que busca jugar un juego sin importar el genero de este, y que no necesariamente conoce los elementos comunes que tiene un juego de rol.
 
@@ -195,7 +194,7 @@ Implicación: Que se interese sobre el juego y continue jugando al pasar el tiem
 
 ***
 
-**U1 Jugador experimentado**
+**AC4 Jugador experimentado**
 
 Descripción: Persona que a jugado otros juegos del mismo género (RPG) y que tiene conocimiento acerca de los elementos que tienen estos juegos. 
 
