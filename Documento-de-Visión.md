@@ -6,7 +6,7 @@
 
 ### 1.1 Objetivo
 
-El objetivo de este documento de visión es mostrar los elementos que son tenidos en cuenta en el desarrollo del proyecto juego de rol “El héroe de las eras”, y contextualizar a las personas que lean este documento sobre los elementos del proyecto.
+El objetivo de este documento de visión es mostrar los elementos tenidos en cuenta en el desarrollo del proyecto juego de rol “El héroe de las eras”, y contextualizar a las personas que lean este documento sobre los elementos del proyecto.
 
 
 ### 1.2 Definiciones, acrónimos y abreviaturas
