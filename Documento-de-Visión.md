@@ -268,6 +268,25 @@ Sistemas que muestran algunas opciones que podrá seleccionar el jugar cuando el
 
 **OB4**: Conseguir un porcentaje alto en reseñas positivas.
 
+### Reglas de negocio
+**RN1**: La creación del personaje solo se hará cuando el jugador haya escogido la raza, clase, aspecto y nombre del personaje.
+
+**RN2**: Para crear el personaje el jugador deberá asignar un nombre valido al personaje. Para que un nombre sea valido no debe contener caracteres especiales (excepto algunos que se permitan).
+
+**RN3**: El jugador podrá finalizar la creación del personaje cuando lo decida siempre y cuando cumpla con **RN1**.
+
+**RN4**: La distribución de puntos de característica solo estará disponible cuando los puntos característica sean mayores a 0.
+
+**RN5**: Las características de las habilidades se actualizarán cuando se hayan distribuido los puntos de características o se haya mejorado una habilidad seleccionada.
+
+**RN6**: Las habilidades estarán disponibles solo cuando se cumplan con los requisitos de la habilidad (Tener un nivel o puntos de característica en específico).
+
+**RN7**: Solo se podrán equipar objetos cuando el personaje cumpla con los requisitos del objeto (Tener un nivel o puntos de característica en específico).
+
+**RN8**: Cada vez que el personaje suba de nivel obtendrá puntos de característica.
+
+
+
 ### 4.1 Perspectiva del proyecto
 
 
