@@ -27,6 +27,8 @@ El objetivo de este documento de visión es mostrar los elementos tenidos en cue
 
 **Single-player**: Hace referencia a videojuegos de un solo jugador.
 
+**RF**: Requisito funcional
+
 
 ### 1.3 Referencias:
 
