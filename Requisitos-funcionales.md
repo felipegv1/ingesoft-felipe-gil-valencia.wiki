@@ -4,11 +4,7 @@
 
 ## Casos de uso
 
-![Caso uso Creacion](https://media.slid.es/uploads/1978114/images/9045059/pasted-from-clipboard.png)
-
-***
-
-![Caso uso Creacion 2](https://media.slid.es/uploads/1978114/images/9045133/pasted-from-clipboard.png)
+![Caso uso Creacion](https://media.slid.es/uploads/1978114/images/9066645/pasted-from-clipboard.png)
 
 ***
 
