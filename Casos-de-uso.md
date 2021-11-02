@@ -17,4 +17,4 @@
 
 ***
 
-![inventario](https://media.slid.es/uploads/1978114/images/9074878/pasted-from-clipboard.png)
+![inventario](https://media.slid.es/uploads/1978114/images/9074908/pasted-from-clipboard.png)
