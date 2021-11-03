@@ -6,7 +6,7 @@
 
 ![creacion](https://media.slid.es/uploads/1978114/images/9074874/pasted-from-clipboard.png)
 
-Casos de uso:
+### Creación
 
 [CU_CRE_02-Seleccionar raza del personaje](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=137701536)
 
@@ -22,7 +22,7 @@ Casos de uso:
 
 ![caracteristicas](https://media.slid.es/uploads/1978114/images/9074875/pasted-from-clipboard.png)
 
-Casos de uso:
+### Características
 
 [CU_CAR_01-Abrir interfaz de características](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=1634159155)
 
@@ -35,7 +35,7 @@ Casos de uso:
 
 ![habilidades](https://media.slid.es/uploads/1978114/images/9075867/pasted-from-clipboard.png)
 
-Casos de uso:
+### Habilidades
 
 [CU_HAB_01-Abrir interfaz de habilidades](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=1885480774)
 
@@ -53,7 +53,7 @@ Casos de uso:
 
 ![inventario](https://media.slid.es/uploads/1978114/images/9074908/pasted-from-clipboard.png)
 
-Casos de uso:
+### Inventario
 
 [CU_INV_01-Abrir interfaz de inventario](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=243031444)
 
