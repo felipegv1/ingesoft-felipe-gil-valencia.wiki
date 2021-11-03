@@ -11,7 +11,7 @@
 
 ***
 
-![habilidades](https://media.slid.es/uploads/1978114/images/9074876/pasted-from-clipboard.png)
+![habilidades](https://media.slid.es/uploads/1978114/images/9075867/pasted-from-clipboard.png)
 
 
 
