@@ -1,6 +1,8 @@
-Excel: [Casos de uso](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=1312347892)
+## Datos de los casos de uso
 
-***
+**[Casos de uso](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=1312347892)**
+
+## Casos de uso
 
 ![creacion](https://media.slid.es/uploads/1978114/images/9074874/pasted-from-clipboard.png)
 
