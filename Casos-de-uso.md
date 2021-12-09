@@ -1,8 +1,19 @@
 ## Datos de los casos de uso
+***
 
 **[Casos de uso](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=1312347892)**
 
 ## Casos de uso
+
+
+***
+
+![menu caso de uso](https://media.slid.es/uploads/1978114/images/9182734/pasted-from-clipboard.png)
+
+
+***
+
+
 
 ![creacion](https://media.slid.es/uploads/1978114/images/9074874/pasted-from-clipboard.png)
 
@@ -48,8 +59,6 @@
 [CU_HAB_05-Mejorar habilidad](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=1668567631)
 
 [CU_HAB_06-Actualizar características de habilidad](https://docs.google.com/spreadsheets/d/12X0Vzn-iQfvejFyBBT9cWE1y0Ws-sKbJ7zjjzlWaG5c/edit#gid=147872865)
-
-***
 
 ![inventario](https://media.slid.es/uploads/1978114/images/9074908/pasted-from-clipboard.png)
 
