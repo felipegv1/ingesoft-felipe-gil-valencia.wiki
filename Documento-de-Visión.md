@@ -212,6 +212,10 @@ Sistema propuesto
 
 El sistema propuesto tiene tres módulos principales los cuales serían:
 
+**Menú:**
+
+![menu bpmn](https://media.slid.es/uploads/1978114/images/9182752/pasted-from-clipboard.png)
+
 **Creación**:
 
 En este sistema se ven las características que tendría la creación del personaje que serán seleccionadas por el jugador.
