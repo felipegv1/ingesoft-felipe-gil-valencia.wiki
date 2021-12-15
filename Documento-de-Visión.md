@@ -342,7 +342,7 @@ Acciones que son realizadas por el jugador
 
 ***
 
-## Limites
+### Limites
 
 **L1**: El juego no incluye guías de que hacer en momentos específicos del videojuego.
 
