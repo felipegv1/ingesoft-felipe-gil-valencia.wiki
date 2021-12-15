@@ -8,6 +8,6 @@
 
 ## Diagrama de clases
 
-![diagrama de clases imagen version 2](https://media.slid.es/uploads/1978114/images/9202285/pasted-from-clipboard.png)
+![diagrama de clases imagen version 2](https://media.slid.es/uploads/1978114/images/9202286/pasted-from-clipboard.png)
 
-![diagrama de clases imagen](https://media.slid.es/uploads/1978114/images/9183188/pasted-from-clipboard.png)
+![diagrama de clases imagen](https://media.slid.es/uploads/1978114/images/9202287/pasted-from-clipboard.png)
