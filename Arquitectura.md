@@ -9,7 +9,12 @@
 
 ### Vista de desarrollo
 
+![Vista de desarrollo imagen](https://media.slid.es/uploads/1978114/images/9203352/pasted-from-clipboard.png)
+
 ### Vista de proceso
+
+![vista de proceso imagen](https://media.slid.es/uploads/1978114/images/9203505/pasted-from-clipboard.png)
+
 
 ### Vista física
 
