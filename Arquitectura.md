@@ -1,7 +1,15 @@
-###  Patrón de arquitectura
-## Modelo vista controlador (MVC)
+##  Patrón de arquitectura
+###  Modelo vista controlador (MVC)
 
+## Vistas de Arquitectura 4+1
 
+### Vista lógica
 
 ![diagrama de clases imagen version 2](https://media.slid.es/uploads/1978114/images/9202310/pasted-from-clipboard.png)
+
+### Vista de desarrollo
+
+### Vista de proceso
+
+### Vista física
 
