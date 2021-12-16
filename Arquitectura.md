@@ -13,3 +13,8 @@
 
 ### Vista física
 
+### Escenarios
+
+[Casos de uso](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Casos-de-uso#datos-de-los-casos-de-uso)
+
+
